@@ -1,0 +1,26 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #e5ddd5; margin: 0; display: flex; justify-content: center; height: 100vh; }
+.hidden { display: none !important; }
+
+/* Auth */
+#auth-container { background: #2481cc; width: 100%; display: flex; align-items: center; justify-content: center; }
+.auth-box { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); width: 300px; text-align: center; }
+input { width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+button { width: 100%; padding: 10px; background: #2481cc; color: white; border: none; cursor: pointer; border-radius: 5px; }
+.secondary { background: #34b7f1; margin-top: 5px; }
+
+/* Chat Area */
+#chat-container { width: 100%; max-width: 600px; background: #fff; display: flex; flex-direction: column; }
+header { background: #075e54; color: white; padding: 15px; display: flex; justify-content: space-between; }
+#messages { flex: 1; overflow-y: auto; padding: 20px; background: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png'); }
+.message { margin-bottom: 15px; padding: 10px; border-radius: 10px; max-width: 70%; position: relative; }
+.my-msg { background: #dcf8c6; align-self: flex-start; margin-right: auto; }
+.other-msg { background: white; align-self: flex-end; margin-left: auto; }
+.info { text-align: center; background: rgba(0,0,0,0.1); width: fit-content; margin: 10px auto; font-size: 0.8rem; }
+
+.input-area { padding: 15px; display: flex; background: #f0f0f0; gap: 10px; }
+.input-area input[type="text"] { flex: 1; margin: 0; }
+.input-area button { width: auto; }
+
+img, video { max-width: 100%; border-radius: 5px; }
+
+

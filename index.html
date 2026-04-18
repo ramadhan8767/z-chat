@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Z-Chat Lite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="auth-container">
+        <div class="auth-box">
+            <h2>Z-Chat Lite</h2>
+            <input type="text" id="username" placeholder="اسم المستخدم">
+            <input type="password" id="password" placeholder="كلمة المرور">
+            <button onclick="login()">دخول</button>
+            <button onclick="register()" class="secondary">إنشاء حساب</button>
+        </div>
+    </div>
+
+    <div id="chat-container" class="hidden">
+        <header>
+            <h3>Z-Chat Lite</h3>
+            <span id="user-display"></span>
+        </header>
+        <div id="messages"></div>
+        <div class="input-area">
+            <input type="file" id="fileInput" hidden onchange="uploadFile()">
+            <button onclick="document.getElementById('fileInput').click()">📎</button>
+            <input type="text" id="msgInput" placeholder="اكتب رسالة...">
+            <button onclick="sendMessage()">إرسال</button>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
